@@ -18,7 +18,7 @@
 [![commits](https://badgen.net/github/commits/Tanu-N-Prabhu/Python)](https://github.com/Tanu-N-Prabhu/Python/commits/main?icon=github&color=green)
 [![Last Commit](https://img.shields.io/github/last-commit/Tanu-N-Prabhu/Python?style=flat-square)](./VERSION_HISTORY.md)
 [![Open Source](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://opensource.org/)
-<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Dec 03, 2026<!-- END_LAST_UPDATED --></p>
+<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Dec 04, 2026<!-- END_LAST_UPDATED --></p>
 
 
 
@@ -588,11 +588,11 @@ I recently came across your Medium, GitHub, and portfolio website serendipitousl
 
 ## 🔥 Trending Tech Topics (Auto-updated daily)
 <!-- START_TRENDING -->
-- [The Third Cup: A Place to Land](https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec)
 - [How I Turned Gemini Neon Into a Full Video Production Pipeline](https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85)
-- [🛠️🐈 Catbot's Job Hunting Tool](https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1)
-- [Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory](https://dev.to/amananandrai/pip-the-robot-who-forgot-everything-a-storybook-guide-to-ai-agent-memory-10cp)
 - [Your 400 Bookmarked Articles Are Not a Knowledge Base](https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna)
+- [Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation](https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai)
+- [Catbot Skin Update and Performance Optimization 🪞](https://dev.to/annavi11arrea1/catbot-skin-update-and-performance-optimization-1n5g)
+- [A Little Appreciation for the Brains Behind Brain Buffering 🧠](https://dev.to/_yourbrainbuffer_/a-little-appreciation-for-the-brains-behind-brain-buffering-16oj)
 <!-- END_TRENDING -->
 
 ---
